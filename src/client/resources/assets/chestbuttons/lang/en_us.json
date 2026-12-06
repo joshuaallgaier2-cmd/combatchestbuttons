@@ -1,6 +1,10 @@
 {
 	"chestbuttons.deposit": "Deposit all",
 	"chestbuttons.take": "Take all",
+	"chestbuttons.sort": "Sort",
+	"chestbuttons.sortInventory": "Sort inventory",
 	"chestbuttons.deposit.tooltip": "Click: put everything from your inventory into this container (hotbar stays put)\nShift+click: only put in items this container already has",
-	"chestbuttons.take.tooltip": "Click: take everything out of this container\nShift+click: only take items you already have in your inventory"
+	"chestbuttons.take.tooltip": "Click: take everything out of this container\nShift+click: only take items you already have in your inventory",
+	"chestbuttons.sort.tooltip": "Merge stacks and sort this container. Your inventory is not changed.",
+	"chestbuttons.sortInventory.tooltip": "Merge stacks and sort your main inventory. The hotbar and armor are not changed."
 }

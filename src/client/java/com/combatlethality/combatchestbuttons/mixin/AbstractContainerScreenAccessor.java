@@ -14,4 +14,7 @@ public interface AbstractContainerScreenAccessor {
 
 	@Accessor("imageWidth")
 	int chestbuttons$getImageWidth();
+
+	@Accessor("imageHeight")
+	int chestbuttons$getImageHeight();
 }

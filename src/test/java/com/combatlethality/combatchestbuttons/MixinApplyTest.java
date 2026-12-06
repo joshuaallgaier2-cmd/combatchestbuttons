@@ -28,6 +28,7 @@ class MixinApplyTest {
 		assertTrue(hasMethod(screen, "chestbuttons$getLeftPos"), "leftPos accessor");
 		assertTrue(hasMethod(screen, "chestbuttons$getTopPos"), "topPos accessor");
 		assertTrue(hasMethod(screen, "chestbuttons$getImageWidth"), "imageWidth accessor");
+		assertTrue(hasMethod(screen, "chestbuttons$getImageHeight"), "imageHeight accessor");
 	}
 
 	@Test
@@ -37,7 +38,7 @@ class MixinApplyTest {
 
 	@Test
 	void clientClassesLinkAgainstMinecraft() {
-		for (String name : new String[] {"ChestButtonsClient", "MovePlanner"}) {
+		for (String name : new String[] {"ChestButtonsClient", "MovePlanner", "SortPlanner"}) {
 			assertDoesNotThrow(
 					() -> Class.forName("com.combatlethality.combatchestbuttons." + name, true, getClass().getClassLoader()),
 					name);
