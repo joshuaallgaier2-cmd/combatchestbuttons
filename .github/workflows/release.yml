@@ -28,4 +28,4 @@ jobs:
           gh release create "${GITHUB_REF_NAME}" "$JAR" \
             --title "CombatChestButtons ${GITHUB_REF_NAME}" \
             --generate-notes \
-            --notes "Adds Deposit all and Take all buttons to chests, barrels, ender chests and shulker boxes. Requires Fabric Loader + Fabric API for Minecraft 26.3. Drop the jar into your mods folder."
+            --notes "Adds Deposit all, Take all, Sort and Sort inventory buttons to chests, barrels, ender chests and shulker boxes. Requires Fabric Loader + Fabric API for Minecraft 26.3. Drop the jar into your mods folder."
