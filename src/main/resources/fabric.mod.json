@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "chestbuttons",
+	"version": "${version}",
+	"name": "CombatChestButtons",
+	"description": "Adds vanilla-style Deposit all and Take all buttons beside chests, barrels, ender chests and shulker boxes. Shift+click a button to only move items already on the other side. Client-side only.",
+	"authors": [
+		"CombatLethality"
+	],
+	"contact": {
+		"homepage": "https://github.com/joshuaallgaier2-cmd/combatchestbuttons",
+		"sources": "https://github.com/joshuaallgaier2-cmd/combatchestbuttons",
+		"issues": "https://github.com/joshuaallgaier2-cmd/combatchestbuttons/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/chestbuttons/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.combatlethality.combatchestbuttons.ChestButtonsClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "chestbuttons.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

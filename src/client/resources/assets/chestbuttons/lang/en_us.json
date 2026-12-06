@@ -1,0 +1,6 @@
+{
+	"chestbuttons.deposit": "Deposit all",
+	"chestbuttons.take": "Take all",
+	"chestbuttons.deposit.tooltip": "Click: put everything from your inventory into this container (hotbar stays put)\nShift+click: only put in items this container already has",
+	"chestbuttons.take.tooltip": "Click: take everything out of this container\nShift+click: only take items you already have in your inventory"
+}

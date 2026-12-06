@@ -1,0 +1,31 @@
+name: release
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: gradle/actions/wrapper-validation@v6
+      - uses: actions/setup-java@v5
+        with:
+          java-version: '25'
+          distribution: 'microsoft'
+      - run: chmod +x ./gradlew
+      - name: Build
+        run: ./gradlew build
+      - name: Publish release with jar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          JAR=$(ls build/libs/combatchestbuttons-*.jar | grep -v -- '-sources' | head -n 1)
+          echo "Attaching $JAR"
+          gh release create "${GITHUB_REF_NAME}" "$JAR" \
+            --title "CombatChestButtons ${GITHUB_REF_NAME}" \
+            --generate-notes \
+            --notes "Adds Deposit all and Take all buttons to chests, barrels, ender chests and shulker boxes. Requires Fabric Loader + Fabric API for Minecraft 26.3. Drop the jar into your mods folder."
