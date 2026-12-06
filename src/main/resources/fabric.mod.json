@@ -3,7 +3,7 @@
 	"id": "chestbuttons",
 	"version": "${version}",
 	"name": "CombatChestButtons",
-	"description": "Adds vanilla-style Deposit all and Take all buttons beside chests, barrels, ender chests and shulker boxes. Shift+click a button to only move items already on the other side. Client-side only.",
+	"description": "Adds vanilla-style Deposit all, Take all and Sort buttons beside chests, barrels, ender chests and shulker boxes. Shift+click Deposit or Take to only move items already on the other side. Client-side only.",
 	"authors": [
 		"CombatLethality"
 	],
